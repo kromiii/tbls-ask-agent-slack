@@ -5,7 +5,7 @@ go 1.26.8
 require (
 	github.com/jellydator/ttlcache/v3 v3.4.1
 	github.com/joho/godotenv v1.5.1
-	github.com/k1LoW/tbls-ask v0.7.2
+	github.com/k1LoW/tbls-ask v0.7.3
 	github.com/slack-go/slack v0.36.0
 	github.com/stretchr/testify v1.12.1
 	gopkg.in/yaml.v2 v2.4.0
