@@ -1,5 +1,10 @@
 # Changelog
 
+## [v1.0.7](https://github.com/kromiii/tbls-ask-agent-slack/compare/v1.0.6...v1.0.7) - 2027-01-02
+
+- Bump github.com/k1LoW/tbls-ask from 0.7.2 to 0.7.3 in the all-dependencies group by @dependabot[bot] in https://github.com/kromiii/tbls-ask-agent-slack/pull/181
+- Bump github.com/andybalholm/brotli from 1.2.0 to 1.2.7 by @dependabot[bot] in https://github.com/kromiii/tbls-ask-agent-slack/pull/183
+
 ## [v1.0.6](https://github.com/kromiii/tbls-ask-agent-slack/compare/v1.0.5...v1.0.6) - 2026-12-13
 
 - Bump github.com/klauspost/compress from 1.18.7 to 1.20.2 by @dependabot[bot] in https://github.com/kromiii/tbls-ask-agent-slack/pull/179
